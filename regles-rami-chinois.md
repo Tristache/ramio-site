@@ -1,6 +1,7 @@
 ---
 title: "Rami voleur : règles, joker, nombre de cartes"
 mesure: true
+regles: true
 description: >-
   Règles du rami voleur (ou rami chinois) : combien de cartes à 2, 3 ou 4,
   pas de défausse, tierce franche, joker. Cas concrets et questions

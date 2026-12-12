@@ -7,6 +7,17 @@
      (tristache.github.io/ramio-site) ne doit pas concurrencer le site dans Google. {%- endcomment -%}
 {%- capture seo -%}{% seo %}{%- endcapture -%}
 {{ seo | replace: 'https://tristache.github.io/ramio-site/', 'https://quintaingames.com/ramio/' }}
+{%- if page.regles %}
+{%- comment -%} Pages de règles par variante locale, déclarées à Google comme
+     versions de langue les unes des autres (les quatre autres sont des pages
+     statiques de quintaingames-site, qui portent le même bloc). {%- endcomment %}
+    <link rel="alternate" hreflang="en" href="https://quintaingames.com/ramio/manipulation-rummy/">
+    <link rel="alternate" hreflang="fr" href="https://quintaingames.com/ramio/regles-rami-chinois.html">
+    <link rel="alternate" hreflang="de" href="https://quintaingames.com/ramio/raeuber-romme/">
+    <link rel="alternate" hreflang="it" href="https://quintaingames.com/ramio/machiavelli/">
+    <link rel="alternate" hreflang="pt-BR" href="https://quintaingames.com/ramio/mexe-mexe/">
+    <link rel="alternate" hreflang="x-default" href="https://quintaingames.com/ramio/manipulation-rummy/">
+{%- endif %}
     <!-- Pages de texte (règles, politiques, mentions) : même habillage que
          l'accueil (_layouts/accueil.html), polices hébergées sur le site. -->
     <meta name="viewport" content="width=device-width, initial-scale=1">

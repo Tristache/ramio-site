@@ -41,3 +41,5 @@ Penalties add up from round to round; the game ends as soon as a player
 reaches 100 points, and the least penalized player wins. The app also offers a **single-round game**, ideal for a quick match.
 These points only count in a custom game: public games are played in a
 single round, without points.
+
+To learn more: [the rules of Manipulation Rummy, jokers included](https://quintaingames.com/ramio/manipulation-rummy/).
