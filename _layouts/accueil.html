@@ -8,6 +8,9 @@
 {%- assign t = site.data.accueil[lang] -%}
 {%- assign img = "en" -%}
 {%- if lang == "fr" -%}{%- assign img = "fr" -%}{%- endif -%}
+{%- comment -%} Animation : une par langue, sauf l'arabe (anglais). Tournage : app/test/film_emprunt_test.dart. {%- endcomment -%}
+{%- assign film = lang -%}
+{%- if lang == "ar" -%}{%- assign film = "en" -%}{%- endif -%}
 {%- comment -%} defi=jour : casse-tête du jour du site (webDailyPuzzleId côté app), jamais le défi classé. {%- endcomment -%}
 {%- capture defi -%}https://quintaingames.com/ramio/defi/?defi=jour&amp;couleurs=4&amp;lang={{ lang }}&amp;src=page-ramio{%- endcapture -%}
 {%- comment -%} Vitrine App Store du pays de la langue (sinon Apple sert la vitrine américaine en anglais). {%- endcomment -%}
@@ -108,7 +111,7 @@
           <p class="essai"><a href="{{ defi }}">{{ t.essayer }}</a></p>
         </div>
         <div>
-          <div class="telephone"><video src="assets/ramio-reorganisation-{{ img }}.mp4" poster="assets/ramio-reorganisation-{{ img }}.jpg" width="420" height="898" autoplay muted loop playsinline aria-label="{{ t.alt_gif }}"></video></div>
+          <div class="telephone"><video src="assets/ramio-emprunt-{{ film }}.mp4" poster="assets/ramio-emprunt-{{ film }}.jpg" width="420" height="898" autoplay muted loop playsinline aria-label="{{ t.alt_gif }}"></video></div>
           <p class="legende">{{ t.legende_gif }}</p>
         </div>
       </section>
